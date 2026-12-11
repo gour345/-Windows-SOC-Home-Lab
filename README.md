@@ -1,7 +1,6 @@
 # Windows SOC Security Monitoring Dashboard
 ## Project Overview
 
-## Project Overview
 
 The Windows SOC Security Monitoring Dashboard was developed using Splunk Dashboard Studio as part of my hands-on Security Operations Center (SOC) monitoring lab. The main objective of this dashboard is to gain practical experience in collecting, monitoring, analysing, and visualising Windows security events in a SIEM environment.
 
