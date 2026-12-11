@@ -1,5 +1,5 @@
-# -Windows-SOC-Home-Lab
 # Windows SOC Security Monitoring Dashboard
+## Project Overview
 
 ## Project Overview
 
